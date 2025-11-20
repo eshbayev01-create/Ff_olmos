@@ -1,2 +1,0 @@
-# Ff_olmos
-Salom
